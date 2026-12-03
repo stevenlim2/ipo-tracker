@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-02T13:52:37.724428+00:00",
+  "updatedAt": "2026-12-03T16:33:43.450257+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "https://www.finuts.co.kr/html/ipo/",
   "listingMatches": 36,
@@ -253,14 +253,6 @@
       "listingDate": "2026-11-20"
     },
     {
-      "name": "하나에어로다이내믹스",
-      "subscriptionStart": "2026-11-10",
-      "subscriptionEnd": "2026-11-11",
-      "brokers": "IBK",
-      "type": "일반공모주",
-      "listingDate": "2026-11-20"
-    },
-    {
       "name": "씨앤엠",
       "subscriptionStart": "2026-11-12",
       "subscriptionEnd": "2026-11-13",
@@ -413,13 +405,6 @@
       "type": "일반공모주"
     },
     {
-      "name": "태석광학",
-      "subscriptionStart": "2026-12-14",
-      "subscriptionEnd": "2026-12-15",
-      "brokers": "신한, 대신",
-      "type": "일반공모주"
-    },
-    {
       "name": "이나인페이",
       "subscriptionStart": "2026-12-16",
       "subscriptionEnd": "2026-12-17",
@@ -438,6 +423,20 @@
       "subscriptionStart": "2026-12-17",
       "subscriptionEnd": "2026-12-18",
       "brokers": "한국, 유안타",
+      "type": "일반공모주"
+    },
+    {
+      "name": "비엔케이제4호스팩",
+      "subscriptionStart": "2027-01-11",
+      "subscriptionEnd": "2027-01-12",
+      "brokers": "BNK",
+      "type": "스팩"
+    },
+    {
+      "name": "태석광학",
+      "subscriptionStart": "2027-01-18",
+      "subscriptionEnd": "2027-01-19",
+      "brokers": "신한, 대신",
       "type": "일반공모주"
     },
     {
