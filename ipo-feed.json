@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-04T19:03:09.884887+00:00",
+  "updatedAt": "2026-12-05T02:26:17.368746+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "https://www.finuts.co.kr/html/ipo/",
   "listingMatches": 36,
@@ -253,26 +253,12 @@
       "listingDate": "2026-11-20"
     },
     {
-      "name": "씨앤엠",
-      "subscriptionStart": "2026-11-12",
-      "subscriptionEnd": "2026-11-13",
-      "brokers": "한국투자증권",
-      "type": "일반공모주"
-    },
-    {
       "name": "엠비디",
       "subscriptionStart": "2026-11-12",
       "subscriptionEnd": "2026-11-13",
       "brokers": "하나",
       "type": "일반공모주",
       "listingDate": "2026-11-24"
-    },
-    {
-      "name": "제이앤티지",
-      "subscriptionStart": "2026-11-12",
-      "subscriptionEnd": "2026-11-13",
-      "brokers": "대신증권,NH투자증권",
-      "type": "일반공모주"
     },
     {
       "name": "에스에프씨 (유가)",
