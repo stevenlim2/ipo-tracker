@@ -1,8 +1,8 @@
 {
-  "updatedAt": "2026-12-09T20:56:19.841089+00:00",
+  "updatedAt": "2026-12-10T10:23:12.742163+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "https://www.finuts.co.kr/html/ipo/",
-  "listingMatches": 37,
+  "listingMatches": 38,
   "ipos": [
     {
       "name": "엔에이치스팩34호",
@@ -354,7 +354,8 @@
       "subscriptionStart": "2026-12-11",
       "subscriptionEnd": "2026-12-14",
       "brokers": "한국",
-      "type": "일반공모주"
+      "type": "일반공모주",
+      "listingDate": "2026-12-22"
     },
     {
       "name": "KTE",
