@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-10T10:23:12.742163+00:00",
+  "updatedAt": "2026-12-11T05:52:02.817373+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "https://www.finuts.co.kr/html/ipo/",
   "listingMatches": 38,
@@ -251,13 +251,6 @@
       "brokers": "하나",
       "type": "일반공모주",
       "listingDate": "2026-11-24"
-    },
-    {
-      "name": "에스에프씨 (유가)",
-      "subscriptionStart": "2026-11-18",
-      "subscriptionEnd": "2026-11-19",
-      "brokers": "미래에셋증권,한국투자증권,삼성증권",
-      "type": "일반공모주"
     },
     {
       "name": "유캐스트",
