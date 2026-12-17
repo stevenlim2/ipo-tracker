@@ -1,24 +1,9 @@
 {
-  "updatedAt": "2026-12-16T17:13:03.576488+00:00",
+  "updatedAt": "2026-12-17T00:03:36.209757+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "previously-verified-only",
   "listingMatches": 0,
   "ipos": [
-    {
-      "name": "신영스팩12호",
-      "subscriptionStart": "2026-11-24",
-      "subscriptionEnd": "2026-11-25",
-      "brokers": "신영",
-      "type": "스팩",
-      "listingDate": "2026-12-03"
-    },
-    {
-      "name": "케이엠에프",
-      "subscriptionStart": "2026-11-24",
-      "subscriptionEnd": "2026-11-25",
-      "brokers": "IBK투자증권",
-      "type": "일반공모주"
-    },
     {
       "name": "에이엔에이치스트럭쳐",
       "subscriptionStart": "2026-11-27",
