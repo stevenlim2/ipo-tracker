@@ -1,17 +1,9 @@
 {
-  "updatedAt": "2026-12-23T18:59:02.385548+00:00",
+  "updatedAt": "2026-12-24T00:20:48.113496+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "previously-verified-only",
   "listingMatches": 0,
   "ipos": [
-    {
-      "name": "엔키화이트햇",
-      "subscriptionStart": "2026-12-01",
-      "subscriptionEnd": "2026-12-02",
-      "brokers": "신영",
-      "type": "일반공모주",
-      "listingDate": "2026-12-11"
-    },
     {
       "name": "우리투자스팩1호",
       "subscriptionStart": "2026-12-02",
