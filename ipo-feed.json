@@ -1,24 +1,9 @@
 {
-  "updatedAt": "2026-12-24T22:52:39.641348+00:00",
+  "updatedAt": "2026-12-25T05:58:11.926082+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "previously-verified-only",
   "listingMatches": 0,
   "ipos": [
-    {
-      "name": "우리투자스팩1호",
-      "subscriptionStart": "2026-12-02",
-      "subscriptionEnd": "2026-12-03",
-      "brokers": "우리투자증권",
-      "type": "스팩"
-    },
-    {
-      "name": "우리투자제1호스팩",
-      "subscriptionStart": "2026-12-02",
-      "subscriptionEnd": "2026-12-03",
-      "brokers": "우리",
-      "type": "스팩",
-      "listingDate": "2026-12-14"
-    },
     {
       "name": "이노보테라퓨틱스",
       "subscriptionStart": "2026-12-07",
