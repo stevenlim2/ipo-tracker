@@ -1,16 +1,9 @@
 {
-  "updatedAt": "2026-12-30T23:43:11.096582+00:00",
+  "updatedAt": "2026-12-31T01:01:49.049943+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "previously-verified-only",
   "listingMatches": 0,
   "ipos": [
-    {
-      "name": "마더스제약",
-      "subscriptionStart": "2026-12-08",
-      "subscriptionEnd": "2026-12-09",
-      "brokers": "KB, NH",
-      "type": "일반공모주"
-    },
     {
       "name": "다비오",
       "subscriptionStart": "2026-12-09",
