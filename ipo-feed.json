@@ -1,25 +1,9 @@
 {
-  "updatedAt": "2026-12-31T23:36:15.774040+00:00",
+  "updatedAt": "2027-01-01T06:51:44.278748+00:00",
   "source": "https://www.finuts.co.kr/html/ipo/",
   "listingSource": "previously-verified-only",
   "listingMatches": 0,
   "ipos": [
-    {
-      "name": "다비오",
-      "subscriptionStart": "2026-12-09",
-      "subscriptionEnd": "2026-12-10",
-      "brokers": "대신",
-      "type": "일반공모주",
-      "listingDate": "2026-12-18"
-    },
-    {
-      "name": "인터엑스",
-      "subscriptionStart": "2026-12-09",
-      "subscriptionEnd": "2026-12-10",
-      "brokers": "한국, BNK",
-      "type": "일반공모주",
-      "listingDate": "2026-12-21"
-    },
     {
       "name": "데스틴파워",
       "subscriptionStart": "2026-12-11",
